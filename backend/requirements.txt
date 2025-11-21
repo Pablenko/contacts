@@ -1,0 +1,6 @@
+fastapi==0.118.*
+pydantic==2.11.*
+uvicorn==0.37.*
+fastapi-pagination==0.15.*
+python-multipart==0.0.20
+pytest
